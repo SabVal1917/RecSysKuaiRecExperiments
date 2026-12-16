@@ -2,5 +2,7 @@
 
 ФИО: Хомяков Максимилиан Валерьевич
 
-- [Домашнее задание 1 — KuaiRec](hw1/DATA.md)
-- [Ноутбук с экспериментами](hw1/experiments.ipynb)
+- [Домашнее задание 1 - KuaiRec](hw1/DATA.md)
+- [Ноутбук первой работы](hw1/experiments.ipynb)
+- [Домашнее задание 2 - Дзен](hw2/DATA.md)
+- [Ноутбук второй работы](hw2/experiments.ipynb)

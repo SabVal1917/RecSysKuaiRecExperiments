@@ -1,0 +1,3 @@
+order,NDCG@10,groups,mean_rated_candidates,groups_without_positive
+relevance,0.8960670230132385,2327,2.1190373871938117,4972
+attractiveness,0.9040665194451197,2327,2.1190373871938117,4972

@@ -1,0 +1,3 @@
+split,users_total,positive_total,positive_outside_catalog,positive_seen,positive_without_history,unique_positive_items_total,unique_positive_items_outside_catalog,users_evaluated,users_excluded,positive_evaluated,unique_target_items
+validation,4000,61707,25395,0,7,27551,18901,3851,149,36305,8649
+test,4000,60324,34454,0,15,22051,16875,3709,291,25855,5176

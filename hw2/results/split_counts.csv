@@ -1,0 +1,9 @@
+split,stage,users,items,interactions,positive,negative
+history,before_catalog,4000,96371,1339392,185519,1153873
+history,in_catalog,4000,10000,696678,119573,577105
+fit,before_catalog,4000,74948,447003,61657,385346
+fit,in_catalog,3998,9946,229449,36557,192892
+validation,before_catalog,4000,74952,448630,61707,386923
+validation,in_catalog,4000,9944,229912,36312,193600
+test,before_catalog,4000,64683,492421,60324,432097
+test,in_catalog,3993,7644,172084,25870,146214

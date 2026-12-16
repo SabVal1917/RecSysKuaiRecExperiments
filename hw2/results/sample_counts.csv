@@ -1,0 +1,4 @@
+scope,users,items,train_interactions,train_positive,test_interactions,test_positive
+full,75910,104503,42185503,5792423,9324073,1157843
+sample,4000,103633,2235025,308883,492421,60324
+sample_in_catalog,4000,10000,1156039,192442,172084,25870
